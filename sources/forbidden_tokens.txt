@@ -1,0 +1,15 @@
+# 反向校验用：禁词与残留清单（不参与正文，扫描时排除本文件）
+占位
+placeholder
+TODO
+TBD
+待填
+待补
+localhost
+127.0.0.1
+0.0.0.0
+Bearer
+cph_
+gho_
+ghp_
+xxx
